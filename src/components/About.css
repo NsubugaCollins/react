@@ -1,0 +1,29 @@
+.about-page {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.7;
+}
+
+.about-content p {
+  text-align: justify;
+  margin-bottom: 1.5rem;
+}
+
+.contact-section {
+  border-top: 3px solid #007bff;
+}
+
+.social-icons a img {
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover img {
+  transform: scale(1.2);
+}
+.about-section {
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white; /* optional for better contrast */
+  padding: 60px 20px;
+}

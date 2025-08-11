@@ -1,0 +1,26 @@
+/* Navbar.css */
+.custom-navbar {
+  background-color: #8B5CF6; /* Violet */
+}
+
+.navbar-brand .logo {
+  width: 40px;
+  height: 40px;
+}
+
+.company-name {
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.nav-link {
+  color: #F9FAFB !important; /* Light gray */
+  font-weight: 500;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #d1c4e9 !important;
+}
